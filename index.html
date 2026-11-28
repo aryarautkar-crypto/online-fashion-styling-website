@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleNest | Online Fashion Styling Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>StyleNest</h1>
+                <p>Your Everyday Online Fashion Styling Guide</p>
+            </div>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="outfits.html">Outfit Suggestions</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h2>Discover Your Personal Style Effortlessly</h2>
+            <p>
+                Welcome to StyleNest, an online fashion styling portal designed to help you explore
+                seasonal collections, understand styling categories, get smart outfit suggestions, and
+                browse curated lookbook galleries.
+            </p>
+            <a href="outfits.html" class="btn">Get Outfit Suggestion</a>
+            <a href="collections.html" class="btn btn-secondary">Explore Collections</a>
+        </section>
+
+        <!-- Featured Looks using Flexbox -->
+        <section class="section-box">
+            <h2 class="section-title">Featured Seasonal Collections</h2>
+            <div class="flex-grid">
+                <article class="card">
+                    <img src="images/summer-casual.jpg" alt="Summer Casual Pastel Linen Look">
+                    <span class="badge">Summer Casual</span>
+                    <h3>Pastel Linen Breeze</h3>
+                    <p>Breathable linen shirts paired with light cotton bottoms for sunny college and weekend outings.</p>
+                    <a href="collections.html" class="btn">View Collection</a>
+                </article>
+
+                <article class="card">
+                    <img src="images/ethnic-festive.jpg" alt="Festive Peach Ethnic Kurta Set">
+                    <span class="badge">Festive Ethnic</span>
+                    <h3>Traditional Pastel Charm</h3>
+                    <p>Elegant embroidered kurta sets with soft dupattas ideal for festivals and family celebrations.</p>
+                    <a href="categories.html" class="btn">See Category Tips</a>
+                </article>
+
+                <article class="card">
+                    <img src="images/office-formal.jpg" alt="Formal Navy Blazer Look">
+                    <span class="badge">Formal Wear</span>
+                    <h3>Smart Tailored Formals</h3>
+                    <p>Sharp blazers, crisp shirts, and comfortable loafers tailored for interviews and office days.</p>
+                    <a href="gallery.html" class="btn">Open Lookbook</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Two Column Section: Table + Aside Tips -->
+        <div class="two-col">
+            <section class="section-box col-main">
+                <h2 class="section-title">Seasonal Fashion Trend Guide (2026)</h2>
+                <p>Use this quick reference table to match fabrics, colors, and occasions throughout the year:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Season</th>
+                            <th>Recommended Fabric</th>
+                            <th>Trending Colors</th>
+                            <th>Best Styling Focus</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Summer</td>
+                            <td>Linen &amp; Pure Cotton</td>
+                            <td>Pastel Beige, Ivory, Sky Blue</td>
+                            <td>Light breathable layers and sun accessories</td>
+                        </tr>
+                        <tr>
+                            <td>Monsoon</td>
+                            <td>Cotton Blends &amp; Denim</td>
+                            <td>Olive Green, Navy, Mustard</td>
+                            <td>Quick-dry outfits and sturdy footwear</td>
+                        </tr>
+                        <tr>
+                            <td>Festive / Autumn</td>
+                            <td>Chanderi Silk &amp; Georgette</td>
+                            <td>Peach, Emerald, Champagne Gold</td>
+                            <td>Statement ethnic silhouettes and jewelry</td>
+                        </tr>
+                        <tr>
+                            <td>Winter</td>
+                            <td>Wool Blend &amp; Knitwear</td>
+                            <td>Camel, Cream, Charcoal</td>
+                            <td>Structured trench coats and cozy scarves</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>How StyleNest Works (3 Simple Steps)</h3>
+                <ol class="styled-list">
+                    <li>Browse our <a href="collections.html">Fashion Collections</a> to check fabrics and XML catalog details.</li>
+                    <li>Explore <a href="categories.html">Styling Categories</a> to learn wardrobe essentials for each occasion.</li>
+                    <li>Visit <a href="outfits.html">Outfit Suggestions</a> to generate custom pairings or book a styling request.</li>
+                </ol>
+            </section>
+
+            <aside class="col-aside">
+                <h3>Quick Styling Rules</h3>
+                <ul>
+                    <li>Follow the <strong>3-color rule</strong> for clean, balanced outfits.</li>
+                    <li>Always fit clothes to your shoulders and waist first.</li>
+                    <li>Keep one statement piece (watch, scarf, or shoes) per outfit.</li>
+                    <li>Invest in neutral basics like white tees, navy blazers, and blue jeans.</li>
+                </ul>
+
+                <hr style="margin: 15px 0; border: 0; border-top: 1px solid #e4d4d7;">
+
+                <h3>Weekly Style Alert</h3>
+                <form id="newsletterForm" novalidate>
+                    <div class="form-group">
+                        <label for="newsletterEmail">Subscribe for Free Tips:</label>
+                        <input type="email" id="newsletterEmail" placeholder="Enter your email">
+                        <span id="newsletterError" class="error-msg"></span>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Subscribe</button>
+                </form>
+                <div id="newsletterSuccess" class="success-box" style="display: none;"></div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 StyleNest - Online Fashion Styling Website | College Web Technology Lab Project</p>
+        <p style="margin-top: 6px;">
+            <a href="index.html">Home</a> |
+            <a href="collections.html">Collections</a> |
+            <a href="categories.html">Categories</a> |
+            <a href="outfits.html">Outfit Suggestions</a> |
+            <a href="gallery.html">Gallery</a>
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

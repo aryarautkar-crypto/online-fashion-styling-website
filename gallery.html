@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery | StyleNest Fashion Styling</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>StyleNest</h1>
+                <p>Your Everyday Online Fashion Styling Guide</p>
+            </div>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="outfits.html">Outfit Suggestions</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-box">
+            <h2 class="section-title">Fashion Lookbook Image Gallery</h2>
+            <p style="margin-bottom: 14px;">
+                Click any lookbook photo to preview it in a larger lightbox view, filter by category, or save
+                your favorite looks to your wishlist.
+            </p>
+
+            <div class="filter-bar">
+                <button class="filter-btn gallery-filter-btn active-filter" data-filter="all">All Looks</button>
+                <button class="filter-btn gallery-filter-btn" data-filter="Casual">Casual</button>
+                <button class="filter-btn gallery-filter-btn" data-filter="Ethnic">Ethnic</button>
+                <button class="filter-btn gallery-filter-btn" data-filter="Formal">Formal</button>
+                <button class="filter-btn gallery-filter-btn" data-filter="Party">Party &amp; Winter</button>
+                <span class="count-note">Saved Looks: <strong id="savedCount">0</strong></span>
+            </div>
+
+            <div class="two-col">
+                <div class="flex-grid col-main">
+                    <figure class="gallery-card" data-category="Casual">
+                        <img src="images/summer-casual.jpg" alt="Summer Pastel Linen Flatlay">
+                        <figcaption>Summer Pastel Linen Shirt, White Shorts &amp; Woven Tote</figcaption>
+                        <div class="gallery-actions">
+                            <button type="button" class="btn view-btn" style="padding: 6px 10px; font-size: 13px;">Preview</button>
+                            <button type="button" class="save-btn" data-look="Summer Pastel Linen">Save Look</button>
+                        </div>
+                    </figure>
+
+                    <figure class="gallery-card" data-category="Ethnic">
+                        <img src="images/ethnic-festive.jpg" alt="Pastel Peach Ethnic Kurta Look">
+                        <figcaption>Festive Peach Chanderi Kurta with Gold Zari Dupatta</figcaption>
+                        <div class="gallery-actions">
+                            <button type="button" class="btn view-btn" style="padding: 6px 10px; font-size: 13px;">Preview</button>
+                            <button type="button" class="save-btn" data-look="Festive Peach Kurta">Save Look</button>
+                        </div>
+                    </figure>
+
+                    <figure class="gallery-card" data-category="Formal">
+                        <img src="images/office-formal.jpg" alt="Navy Blazer Office Formal Look">
+                        <figcaption>Tailored Navy Blazer, White Shirt &amp; Beige Trousers</figcaption>
+                        <div class="gallery-actions">
+                            <button type="button" class="btn view-btn" style="padding: 6px 10px; font-size: 13px;">Preview</button>
+                            <button type="button" class="save-btn" data-look="Navy Office Blazer">Save Look</button>
+                        </div>
+                    </figure>
+
+                    <figure class="gallery-card" data-category="Casual">
+                        <img src="images/streetwear-urban.jpg" alt="Olive Cargo Urban Streetwear">
+                        <figcaption>Olive Cargo Jacket, Graphic Tee &amp; Classic White Sneakers</figcaption>
+                        <div class="gallery-actions">
+                            <button type="button" class="btn view-btn" style="padding: 6px 10px; font-size: 13px;">Preview</button>
+                            <button type="button" class="save-btn" data-look="Olive Urban Streetwear">Save Look</button>
+                        </div>
+                    </figure>
+
+                    <figure class="gallery-card" data-category="Party">
+                        <img src="images/winter-cozy.jpg" alt="Camel Wool Coat Winter Look">
+                        <figcaption>Camel Wool Trench Coat with Cream Knit &amp; Plaid Scarf</figcaption>
+                        <div class="gallery-actions">
+                            <button type="button" class="btn view-btn" style="padding: 6px 10px; font-size: 13px;">Preview</button>
+                            <button type="button" class="save-btn" data-look="Camel Winter Coat">Save Look</button>
+                        </div>
+                    </figure>
+
+                    <figure class="gallery-card" data-category="Party">
+                        <img src="images/party-evening.jpg" alt="Emerald Satin Evening Gown">
+                        <figcaption>Emerald Green Satin Evening Look with Gold Clutch</figcaption>
+                        <div class="gallery-actions">
+                            <button type="button" class="btn view-btn" style="padding: 6px 10px; font-size: 13px;">Preview</button>
+                            <button type="button" class="save-btn" data-look="Emerald Evening Satin">Save Look</button>
+                        </div>
+                    </figure>
+                </div>
+
+                <aside class="col-aside">
+                    <h3>Your Saved Wishlist</h3>
+                    <ul id="savedLooksList" class="styled-list">
+                        <li>No looks saved yet. Click 'Save Look' on any photo!</li>
+                    </ul>
+                    <hr style="margin: 14px 0; border: 0; border-top: 1px solid #e4d4d7;">
+                    <p style="font-size: 13px; margin-bottom: 10px;">
+                        Want help recreating one of these outfits for your wardrobe?
+                    </p>
+                    <a href="outfits.html" class="btn" style="width: 100%; text-align: center;">Ask a Stylist</a>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightboxModal" class="modal-overlay" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button id="closeModalBtn" class="close-modal" aria-label="Close Preview">&times;</button>
+            <img id="modalImg" src="" alt="Lookbook Preview">
+            <p id="modalCaption" style="font-size: 14px; font-weight: bold; color: #3a2634;"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 StyleNest - Online Fashion Styling Website | College Web Technology Lab Project</p>
+        <p style="margin-top: 6px;">
+            <a href="index.html">Home</a> |
+            <a href="collections.html">Collections</a> |
+            <a href="categories.html">Categories</a> |
+            <a href="outfits.html">Outfit Suggestions</a> |
+            <a href="gallery.html">Gallery</a>
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

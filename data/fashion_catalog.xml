@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Well-Formed XML Document: Fashion Styling Catalog -->
+<fashionCatalog store="StyleNest" currency="INR" lastUpdated="2026-11-28">
+    <metadata>
+        <projectTitle>Online Fashion Styling Website</projectTitle>
+        <totalItems>6</totalItems>
+        <description>Structured catalog of fashion collections and styling tips.</description>
+    </metadata>
+
+    <items>
+        <item id="ST01" category="Casual">
+            <name>Pastel Linen Breeze Set</name>
+            <season>Summer</season>
+            <price>1899</price>
+            <fabric>100% Pure Linen</fabric>
+            <occasion>Weekend Brunch / College</occasion>
+            <stylingTip>Pair with tan sandals and a woven tote bag for a relaxed summer look.</stylingTip>
+        </item>
+
+        <item id="ST02" category="Ethnic">
+            <name>Peach Festive Embroidered Kurta</name>
+            <season>Festive / All Season</season>
+            <price>2799</price>
+            <fabric>Chanderi Silk Blend</fabric>
+            <occasion>Festivals / Family Functions</occasion>
+            <stylingTip>Add oxidized jhumkas and embroidered mojaris to complete the ethnic look.</stylingTip>
+        </item>
+
+        <item id="ST03" category="Formal">
+            <name>Classic Navy Tailored Blazer</name>
+            <season>All Season</season>
+            <price>3499</price>
+            <fabric>Cotton Twill</fabric>
+            <occasion>Office / Interviews / Presentations</occasion>
+            <stylingTip>Wear over a crisp white shirt with beige trousers and brown loafers.</stylingTip>
+        </item>
+
+        <item id="ST04" category="Casual">
+            <name>Olive Urban Cargo Jacket</name>
+            <season>Monsoon / Autumn</season>
+            <price>2299</price>
+            <fabric>Heavy Denim Cotton</fabric>
+            <occasion>Hangouts / Travel</occasion>
+            <stylingTip>Layer over a plain white tee with relaxed jeans and clean white sneakers.</stylingTip>
+        </item>
+
+        <item id="ST05" category="Seasonal">
+            <name>Camel Wool Trench Coat</name>
+            <season>Winter</season>
+            <price>4299</price>
+            <fabric>Wool Blend</fabric>
+            <occasion>Winter Outings / Evening Walks</occasion>
+            <stylingTip>Layer with a cream turtleneck sweater, plaid scarf, and ankle boots.</stylingTip>
+        </item>
+
+        <item id="ST06" category="Party">
+            <name>Emerald Satin Evening Outfit</name>
+            <season>All Season</season>
+            <price>3199</price>
+            <fabric>Soft Satin</fabric>
+            <occasion>Evening Party / Farewell</occasion>
+            <stylingTip>Style with minimal gold jewelry and a sleek metallic clutch.</stylingTip>
+        </item>
+    </items>
+</fashionCatalog>
