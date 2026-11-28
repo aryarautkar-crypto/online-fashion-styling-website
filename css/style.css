@@ -1,43 +1,36 @@
-/* External CSS - Short & Sober Named Colors */
-body { font-family: Arial, sans-serif; background: whitesmoke; color: black; margin: 0; line-height: 1.5; }
-header, footer { background: darkslategray; color: white; text-align: center; padding: 12px; }
+/* External CSS - Minimal Sober Named Colors */
+body { font-family: Arial, sans-serif; background: whitesmoke; color: black; margin: 0; }
+header, footer { background: darkslategray; color: white; text-align: center; padding: 10px; }
 header h1 { margin: 0; font-size: 22px; }
 header p { margin: 4px 0 8px; font-size: 13px; color: lightgray; }
 nav ul { list-style: none; margin: 0; padding: 6px; background: slategray; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
-nav a { color: white; text-decoration: none; padding: 4px 10px; font-size: 14px; }
+nav a, footer a { color: white; text-decoration: none; padding: 4px 8px; font-size: 14px; }
 nav a:hover, nav a.active { background: white; color: darkslategray; }
-main { max-width: 960px; margin: 16px auto; padding: 0 12px; }
-.box { background: white; border: 1px solid silver; padding: 14px; margin-bottom: 14px; }
-.hero { background: aliceblue; border: 1px solid lightsteelblue; text-align: center; }
-h2 { color: darkslategray; border-bottom: 1px solid gainsboro; padding-bottom: 5px; margin-top: 0; font-size: 18px; }
-.flex-row { display: flex; flex-wrap: wrap; gap: 12px; }
-.card { border: 1px solid silver; background: snow; padding: 10px; flex: 1 1 200px; max-width: 280px; display: flex; flex-direction: column; justify-content: space-between; }
-.card img { width: 100%; height: 160px; object-fit: cover; border: 1px solid lightgray; margin-bottom: 6px; }
-.card h3 { margin: 4px 0; font-size: 15px; }
-.card p { font-size: 13px; margin: 4px 0 8px; }
-.two-col { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; }
+main { max-width: 960px; margin: 15px auto; padding: 0 12px; }
+h2 { color: darkslategray; border-bottom: 1px solid lightgray; margin-top: 0; font-size: 18px; }
+.box, .col-side { background: white; border: 1px solid silver; padding: 12px; margin-bottom: 14px; }
+.hero { background: aliceblue; text-align: center; }
+.flex-row, .two-col, .filter-bar, .outfit-box { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; }
 .col-main { flex: 2 1 500px; }
-.col-side { flex: 1 1 220px; background: white; border: 1px solid silver; padding: 12px; }
-.btn, .filter-btn, .save-btn { display: inline-block; background: darkslategray; color: white; border: 1px solid darkslategray; padding: 6px 12px; font-size: 13px; text-decoration: none; cursor: pointer; }
-.btn-light, .filter-btn, .save-btn { background: gainsboro; color: black; border: 1px solid gray; }
+.col-side { flex: 1 1 220px; }
+.card { border: 1px solid silver; background: snow; padding: 10px; flex: 1 1 200px; max-width: 280px; }
+.card img, .outfit-box img { width: 100%; height: 155px; object-fit: cover; border: 1px solid lightgray; }
+.outfit-box { background: aliceblue; border: 1px solid darkslategray; padding: 10px; margin-top: 10px; }
+.outfit-box img { width: 150px; height: 140px; }
+.btn, .filter-btn, .save-btn { display: inline-block; background: darkslategray; color: white; border: 1px solid darkslategray; padding: 5px 10px; font-size: 13px; text-decoration: none; cursor: pointer; }
+.btn-light, .filter-btn, .save-btn { background: gainsboro; color: black; border-color: gray; }
 .filter-btn.active-btn, .save-btn.saved { background: darkslategray; color: white; }
-.filter-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
 .right-note { margin-left: auto; font-size: 13px; }
-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13px; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 13px; }
 th, td { border: 1px solid gray; padding: 6px; text-align: left; }
 th { background: gainsboro; }
 label { display: block; font-weight: bold; font-size: 13px; margin-top: 8px; }
-input, select, textarea { width: 100%; box-sizing: border-box; padding: 6px; margin-top: 3px; border: 1px solid gray; font-size: 13px; }
-input[type="checkbox"] { width: auto; }
+input, select, textarea { width: 100%; box-sizing: border-box; padding: 5px; margin-top: 3px; border: 1px solid gray; }
 .error { color: red; font-size: 12px; display: block; }
 .ok-box { background: honeydew; border: 1px solid green; padding: 8px; margin-top: 8px; font-size: 13px; }
-.outfit-box { border: 1px solid darkslategray; background: aliceblue; padding: 10px; margin-top: 10px; display: flex; flex-wrap: wrap; gap: 12px; }
-.outfit-box img { width: 150px; height: 140px; object-fit: cover; border: 1px solid gray; }
 .tip-btn { width: 100%; text-align: left; background: aliceblue; border: 1px solid silver; padding: 7px; margin-top: 6px; font-weight: bold; cursor: pointer; }
-.tip-text { border: 1px solid silver; border-top: none; padding: 8px; font-size: 13px; }
-.xml-box { background: whitesmoke; border: 1px solid gray; padding: 8px; font-family: monospace; font-size: 12px; overflow-x: auto; }
+.tip-text, .xml-box { border: 1px solid silver; padding: 8px; font-size: 13px; background: whitesmoke; overflow-x: auto; }
 .modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: dimgray; display: flex; justify-content: center; align-items: center; }
 .modal-box { background: white; padding: 12px; border: 2px solid black; max-width: 420px; text-align: center; }
-.modal-box img { max-width: 100%; max-height: 290px; }
+.modal-box img { max-width: 100%; max-height: 280px; }
 .hidden { display: none; }
-footer a { color: lightgray; margin: 0 6px; }
