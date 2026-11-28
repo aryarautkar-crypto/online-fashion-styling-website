@@ -1,103 +1,104 @@
-/* External CSS - Beginner Student Style */
+/* External CSS - Simple Beginner Lab Project */
 
 body {
-    font-family: Verdana, Arial, sans-serif;
-    background-color: #fff5f8;
-    color: #222222;
+    font-family: Arial, sans-serif;
+    background-color: #e6f2ff;
+    color: black;
     margin: 0;
     padding: 0;
-    line-height: 1.5;
 }
 
-/* Header and Nav */
 header {
-    background-color: #8b1e4f;
+    background-color: #003366;
     color: white;
-    padding: 15px 20px;
+    padding: 15px;
     text-align: center;
-    border-bottom: 4px solid #ff99c2;
-}
-
-.header-container {
-    max-width: 1000px;
-    margin: auto;
+    border-bottom: 3px solid black;
 }
 
 .logo h1 {
+    font-family: "Times New Roman", serif;
     margin: 0;
-    font-size: 28px;
+    font-size: 32px;
+    color: #ffff99;
 }
 
 .logo p {
-    margin: 4px 0 12px 0;
-    font-size: 13px;
-    color: #ffd6e7;
+    margin: 5px 0 12px 0;
+    font-size: 14px;
+    color: white;
 }
 
 nav ul {
     list-style-type: none;
-    padding: 0;
+    padding: 8px;
     margin: 0;
+    background-color: #005599;
+    border: 1px solid white;
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 15px;
 }
 
 nav ul li a {
-    display: inline-block;
     color: white;
-    background-color: #a82b63;
-    text-decoration: none;
-    padding: 7px 14px;
-    border: 1px solid #ffc2dc;
-    font-size: 14px;
+    text-decoration: underline;
+    font-size: 15px;
+    padding: 4px 8px;
 }
 
-nav ul li a:hover,
+nav ul li a:hover {
+    background-color: yellow;
+    color: black;
+}
+
 nav ul li a.active {
-    background-color: #ffffff;
-    color: #8b1e4f;
+    background-color: white;
+    color: #003366;
     font-weight: bold;
+    text-decoration: none;
 }
 
-/* Main Content */
 main {
-    max-width: 1000px;
-    margin: 20px auto;
-    padding: 0 15px;
+    width: 92%;
+    max-width: 1050px;
+    margin: 15px auto;
+    background-color: white;
+    border: 2px solid black;
+    padding: 15px;
 }
 
 .hero {
-    background-color: #ffe6f0;
-    border: 2px solid #d66a9a;
-    padding: 20px;
+    background-color: #ffffcc;
+    border: 2px solid #003366;
+    padding: 15px;
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .hero h2 {
-    color: #8b1e4f;
+    font-family: "Times New Roman", serif;
+    color: #003366;
     margin-top: 0;
 }
 
-/* Section Boxes */
 .section-box {
-    background-color: #ffffff;
-    border: 2px solid #cccccc;
-    padding: 18px;
-    margin-bottom: 20px;
+    border: 1px solid black;
+    padding: 15px;
+    margin-bottom: 18px;
+    background-color: #fafafa;
 }
 
 .section-title {
-    color: #8b1e4f;
-    border-bottom: 2px solid #8b1e4f;
-    padding-bottom: 5px;
+    font-family: "Times New Roman", serif;
+    color: #990000;
+    border-bottom: 2px solid #990000;
+    padding-bottom: 4px;
     margin-top: 0;
-    font-size: 20px;
 }
 
-/* Flexbox Grid for Cards */
+/* Flexbox Layout */
 .flex-grid {
     display: flex;
     flex-wrap: wrap;
@@ -105,11 +106,11 @@ main {
 }
 
 .card, .gallery-card {
-    background-color: #fffafd;
-    border: 1px solid #999999;
-    padding: 12px;
-    flex: 1 1 260px;
-    max-width: 300px;
+    background-color: white;
+    border: 2px solid #555555;
+    padding: 10px;
+    flex: 1 1 250px;
+    max-width: 290px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -117,38 +118,38 @@ main {
 
 .card img, .gallery-card img {
     width: 100%;
-    height: 190px;
+    height: 175px;
     object-fit: cover;
-    border: 1px solid #666666;
+    border: 2px solid black;
     margin-bottom: 8px;
 }
 
 .card h3 {
-    margin: 5px 0;
+    margin: 4px 0;
     font-size: 17px;
-    color: #333333;
+    color: #003366;
 }
 
 .card p {
     font-size: 13px;
-    margin: 5px 0 10px 0;
+    margin: 4px 0 8px 0;
 }
 
 .badge {
     display: inline-block;
-    background-color: #ffd9e8;
-    color: #8b1e4f;
-    border: 1px solid #8b1e4f;
-    font-size: 11px;
+    background-color: #ffff99;
+    color: black;
+    border: 1px solid black;
+    font-size: 12px;
     font-weight: bold;
-    padding: 2px 6px;
-    margin-bottom: 6px;
+    padding: 2px 5px;
+    margin-bottom: 5px;
     align-self: flex-start;
 }
 
 .price-tag {
     font-weight: bold;
-    color: #006600;
+    color: green;
     margin-bottom: 8px;
     font-size: 14px;
 }
@@ -162,75 +163,76 @@ main {
 }
 
 .col-main {
-    flex: 2 1 540px;
+    flex: 2 1 520px;
 }
 
 .col-aside {
     flex: 1 1 240px;
-    background-color: #fff0f6;
-    border: 2px dashed #b84a7c;
-    padding: 15px;
+    background-color: #fff2cc;
+    border: 2px solid black;
+    padding: 12px;
 }
 
 .col-aside h3 {
     margin-top: 0;
-    color: #8b1e4f;
+    color: #990000;
 }
 
 .styled-list, .col-aside ul {
     padding-left: 20px;
-    font-size: 13px;
+    font-size: 14px;
 }
 
-/* Buttons */
+/* Plain Beginner Buttons */
 .btn {
     display: inline-block;
-    background-color: #8b1e4f;
+    background-color: #005599;
     color: white;
-    padding: 8px 14px;
+    padding: 6px 12px;
     text-decoration: none;
-    border: 1px solid #590f31;
+    border: 2px outset #cccccc;
     font-size: 13px;
     cursor: pointer;
     text-align: center;
 }
 
 .btn:hover {
-    background-color: #b8326e;
+    background-color: #003366;
 }
 
 .btn-secondary {
-    background-color: #eeeeee;
-    color: #222222;
-    border: 1px solid #666666;
+    background-color: #e0e0e0;
+    color: black;
+    border: 2px outset #cccccc;
 }
 
 .btn-secondary:hover {
-    background-color: #dddddd;
+    background-color: #cccccc;
 }
 
-/* Simple HTML Tables */
+/* Classic Bordered HTML Table */
 table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 10px;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
     font-size: 13px;
+    background-color: white;
 }
 
 th, td {
-    border: 1px solid #666666;
-    padding: 8px;
+    border: 1px solid black;
+    padding: 7px;
     text-align: left;
 }
 
 th {
-    background-color: #8b1e4f;
-    color: white;
+    background-color: #add8e6;
+    color: black;
 }
 
 tr:nth-child(even) {
-    background-color: #f9eef3;
+    background-color: #f2f2f2;
 }
 
 /* Filter Bar */
@@ -239,25 +241,25 @@ tr:nth-child(even) {
     flex-wrap: wrap;
     gap: 8px;
     align-items: center;
-    margin-bottom: 15px;
-    background-color: #f3f3f3;
-    padding: 10px;
-    border: 1px solid #cccccc;
+    margin-bottom: 12px;
+    background-color: #eeeeee;
+    padding: 8px;
+    border: 1px solid black;
 }
 
 .filter-btn {
-    background-color: #ffffff;
-    color: #222222;
-    border: 1px solid #666666;
-    padding: 6px 12px;
+    background-color: #e6e6e6;
+    color: black;
+    border: 2px outset #cccccc;
+    padding: 5px 10px;
     cursor: pointer;
     font-size: 13px;
 }
 
 .filter-btn.active-filter,
 .filter-btn:hover {
-    background-color: #8b1e4f;
-    color: #ffffff;
+    background-color: #003366;
+    color: white;
 }
 
 .count-note {
@@ -268,14 +270,14 @@ tr:nth-child(even) {
 
 /* Forms */
 .form-group {
-    margin-bottom: 12px;
+    margin-bottom: 10px;
 }
 
 .form-group label {
     display: block;
     font-weight: bold;
     font-size: 13px;
-    margin-bottom: 4px;
+    margin-bottom: 3px;
 }
 
 .form-group input[type="text"],
@@ -286,10 +288,10 @@ tr:nth-child(even) {
 .form-group textarea {
     width: 100%;
     box-sizing: border-box;
-    padding: 7px;
-    border: 1px solid #777777;
+    padding: 5px;
+    border: 1px solid black;
     font-size: 13px;
-    font-family: inherit;
+    font-family: Arial, sans-serif;
 }
 
 .checkbox-row {
@@ -302,51 +304,52 @@ tr:nth-child(even) {
 .error-msg {
     color: red;
     font-size: 12px;
+    font-weight: bold;
     display: block;
-    margin-top: 3px;
+    margin-top: 2px;
 }
 
 .success-box {
-    background-color: #dff0d8;
-    border: 1px solid #3c763d;
-    color: #2b542c;
+    background-color: #ccffcc;
+    border: 2px solid green;
+    color: black;
     padding: 10px;
-    margin-top: 12px;
+    margin-top: 10px;
     font-size: 13px;
 }
 
 /* Outfit Result */
 .outfit-result {
-    background-color: #fff8fb;
-    border: 2px solid #8b1e4f;
-    padding: 14px;
-    margin-top: 15px;
+    background-color: #e6ffe6;
+    border: 2px solid green;
+    padding: 12px;
+    margin-top: 12px;
     display: flex;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 12px;
     align-items: center;
 }
 
 .outfit-result img {
-    width: 190px;
-    height: 190px;
+    width: 180px;
+    height: 180px;
     object-fit: cover;
-    border: 1px solid #666666;
+    border: 2px solid black;
 }
 
 .outfit-details {
-    flex: 1 1 250px;
+    flex: 1 1 240px;
     font-size: 13px;
 }
 
-/* Gallery Actions */
+/* Gallery */
 .gallery-card {
     text-align: center;
 }
 
 .gallery-card figcaption {
     font-size: 13px;
-    margin: 6px 0 10px 0;
+    margin: 5px 0 8px 0;
 }
 
 .gallery-actions {
@@ -356,16 +359,16 @@ tr:nth-child(even) {
 
 .save-btn {
     flex: 1;
-    background-color: #ffe6f0;
-    color: #8b1e4f;
-    border: 1px solid #8b1e4f;
-    padding: 6px;
+    background-color: #ffe6cc;
+    color: black;
+    border: 2px outset #cccccc;
+    padding: 5px;
     cursor: pointer;
     font-size: 13px;
 }
 
 .save-btn.saved {
-    background-color: #8b1e4f;
+    background-color: green;
     color: white;
 }
 
@@ -385,9 +388,9 @@ tr:nth-child(even) {
 
 .modal-content {
     background-color: white;
-    border: 2px solid #8b1e4f;
+    border: 3px solid black;
     padding: 15px;
-    max-width: 500px;
+    max-width: 480px;
     width: 90%;
     text-align: center;
     position: relative;
@@ -395,13 +398,13 @@ tr:nth-child(even) {
 
 .modal-content img {
     max-width: 100%;
-    max-height: 350px;
-    border: 1px solid #999999;
+    max-height: 340px;
+    border: 2px solid black;
 }
 
 .close-modal {
     position: absolute;
-    top: 6px;
+    top: 5px;
     right: 10px;
     font-size: 22px;
     background: none;
@@ -411,15 +414,15 @@ tr:nth-child(even) {
 
 /* Accordion Tips */
 .tip-item {
-    border: 1px solid #999999;
+    border: 1px solid black;
     margin-bottom: 8px;
 }
 
 .tip-header {
     width: 100%;
-    background-color: #f2e1e8;
+    background-color: #d9edf7;
     border: none;
-    padding: 9px 12px;
+    padding: 8px 10px;
     text-align: left;
     font-weight: bold;
     font-size: 13px;
@@ -430,17 +433,17 @@ tr:nth-child(even) {
 
 .tip-body {
     display: none;
-    padding: 10px 12px;
+    padding: 8px 10px;
     font-size: 13px;
     background-color: white;
 }
 
 /* XML Box */
 .xml-status {
-    background-color: #dff0d8;
-    border: 1px solid #3c763d;
-    color: #2b542c;
-    padding: 6px 10px;
+    background-color: #ccffcc;
+    border: 1px solid green;
+    color: black;
+    padding: 5px 8px;
     font-size: 13px;
     font-weight: bold;
     display: inline-block;
@@ -448,10 +451,10 @@ tr:nth-child(even) {
 }
 
 .xml-code-box {
-    background-color: #f4f4f4;
-    border: 1px solid #999999;
+    background-color: #eeeeee;
+    border: 1px solid black;
     padding: 10px;
-    font-family: Consolas, monospace;
+    font-family: "Courier New", monospace;
     font-size: 12px;
     overflow-x: auto;
     white-space: pre;
@@ -460,21 +463,17 @@ tr:nth-child(even) {
 
 /* Footer */
 footer {
-    background-color: #8b1e4f;
+    background-color: #003366;
     color: white;
     text-align: center;
-    padding: 15px;
-    margin-top: 25px;
+    padding: 12px;
+    margin-top: 20px;
     font-size: 13px;
-    border-top: 4px solid #ff99c2;
+    border-top: 3px solid black;
 }
 
 footer a {
-    color: #ffd6e7;
-    text-decoration: none;
-    margin: 0 6px;
-}
-
-footer a:hover {
+    color: #ffff99;
     text-decoration: underline;
+    margin: 0 6px;
 }
