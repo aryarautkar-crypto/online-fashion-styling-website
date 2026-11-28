@@ -62,11 +62,10 @@
     &lt;main&gt;
         &lt;!-- Hero Section --&gt;
         &lt;section class="hero"&gt;
-            &lt;h2&gt;Discover Your Personal Style Effortlessly&lt;/h2&gt;
+            &lt;h2&gt;Welcome to My Online Fashion Styling Website&lt;/h2&gt;
             &lt;p&gt;
-                Welcome to StyleNest, an online fashion styling portal designed to help you explore
-                seasonal collections, understand styling categories, get smart outfit suggestions, and
-                browse curated lookbook galleries.
+                Hello! This website is created as a web technology project for online fashion styling.
+                Here you can view fashion collections, styling categories, outfit suggestions, and image galleries.
             &lt;/p&gt;
             &lt;a href="outfits.html" class="btn"&gt;Get Outfit Suggestion&lt;/a&gt;
             &lt;a href="collections.html" class="btn btn-secondary"&gt;Explore Collections&lt;/a&gt;
@@ -853,327 +852,284 @@
     &lt;script src="js/script.js"&gt;&lt;/script&gt;
 &lt;/body&gt;
 &lt;/html&gt;
-</code></pre><h3>6. css/style.css (External Stylesheet)</h3><pre><code>/* =====================================================
-   StyleNest - Online Fashion Styling Website
-   External Stylesheet (Beginner-Friendly Clean Layout)
-   ===================================================== */
-
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+</code></pre><h3>6. css/style.css (External Stylesheet)</h3><pre><code>/* External CSS - Beginner Student Style */
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #faf7f5;
-    color: #333333;
-    line-height: 1.6;
+    font-family: Verdana, Arial, sans-serif;
+    background-color: #fff5f8;
+    color: #222222;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
 }
 
-/* Header &amp; Navigation */
+/* Header and Nav */
 header {
-    background-color: #3a2634;
-    color: #ffffff;
-    padding: 15px 30px;
-    border-bottom: 4px solid #c95b72;
+    background-color: #8b1e4f;
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+    border-bottom: 4px solid #ff99c2;
 }
 
 .header-container {
-    max-width: 1100px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
+    max-width: 1000px;
+    margin: auto;
 }
 
 .logo h1 {
-    font-family: Georgia, serif;
-    font-size: 26px;
-    letter-spacing: 1px;
-    color: #ffffff;
+    margin: 0;
+    font-size: 28px;
 }
 
 .logo p {
-    font-size: 12px;
-    color: #f3d5dc;
+    margin: 4px 0 12px 0;
+    font-size: 13px;
+    color: #ffd6e7;
 }
 
 nav ul {
-    list-style: none;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
     display: flex;
+    justify-content: center;
     flex-wrap: wrap;
     gap: 10px;
 }
 
 nav ul li a {
-    color: #ffffff;
+    display: inline-block;
+    color: white;
+    background-color: #a82b63;
     text-decoration: none;
-    padding: 8px 14px;
-    border-radius: 4px;
+    padding: 7px 14px;
+    border: 1px solid #ffc2dc;
     font-size: 14px;
-    font-weight: bold;
-    transition: background-color 0.2s ease;
 }
 
-nav ul li a:hover {
-    background-color: #c95b72;
-}
-
+nav ul li a:hover,
 nav ul li a.active {
-    background-color: #c95b72;
-    color: #ffffff;
+    background-color: #ffffff;
+    color: #8b1e4f;
+    font-weight: bold;
 }
 
-/* Main Container */
+/* Main Content */
 main {
-    max-width: 1100px;
-    margin: 25px auto;
-    padding: 0 20px;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
 }
 
-/* Hero Banner */
 .hero {
-    background-color: #f5e6e8;
-    border: 1px solid #e4c7cc;
-    border-radius: 8px;
-    padding: 35px 25px;
+    background-color: #ffe6f0;
+    border: 2px solid #d66a9a;
+    padding: 20px;
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
 }
 
 .hero h2 {
-    font-family: Georgia, serif;
-    font-size: 30px;
-    color: #3a2634;
-    margin-bottom: 12px;
+    color: #8b1e4f;
+    margin-top: 0;
 }
 
-.hero p {
-    max-width: 700px;
-    margin: 0 auto 20px auto;
-    font-size: 16px;
-    color: #4d3b46;
-}
-
-/* Buttons */
-.btn {
-    display: inline-block;
-    background-color: #b84a62;
-    color: #ffffff;
-    padding: 10px 18px;
-    text-decoration: none;
-    border: none;
-    border-radius: 4px;
-    font-size: 14px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-}
-
-.btn:hover {
-    background-color: #93354a;
-}
-
-.btn-secondary {
-    background-color: #ffffff;
-    color: #3a2634;
-    border: 1px solid #3a2634;
-}
-
-.btn-secondary:hover {
-    background-color: #3a2634;
-    color: #ffffff;
-}
-
-/* Sections &amp; Headings */
+/* Section Boxes */
 .section-box {
     background-color: #ffffff;
-    border: 1px solid #e2d8d5;
-    border-radius: 6px;
-    padding: 22px;
-    margin-bottom: 25px;
+    border: 2px solid #cccccc;
+    padding: 18px;
+    margin-bottom: 20px;
 }
 
 .section-title {
-    font-family: Georgia, serif;
-    font-size: 22px;
-    color: #3a2634;
-    border-bottom: 2px solid #f0d7dc;
-    padding-bottom: 8px;
-    margin-bottom: 16px;
+    color: #8b1e4f;
+    border-bottom: 2px solid #8b1e4f;
+    padding-bottom: 5px;
+    margin-top: 0;
+    font-size: 20px;
 }
 
-/* Flexbox Layouts */
+/* Flexbox Grid for Cards */
 .flex-grid {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
-    justify-content: flex-start;
+    gap: 15px;
 }
 
-.card {
-    background-color: #ffffff;
-    border: 1px solid #ddd2cf;
-    border-radius: 6px;
-    padding: 15px;
-    flex: 1 1 290px;
-    max-width: 340px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+.card, .gallery-card {
+    background-color: #fffafd;
+    border: 1px solid #999999;
+    padding: 12px;
+    flex: 1 1 260px;
+    max-width: 300px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
 }
 
-.card img {
+.card img, .gallery-card img {
     width: 100%;
-    height: 210px;
+    height: 190px;
     object-fit: cover;
-    border-radius: 4px;
-    margin-bottom: 12px;
-    border: 1px solid #eeeeee;
+    border: 1px solid #666666;
+    margin-bottom: 8px;
 }
 
 .card h3 {
-    font-size: 18px;
-    color: #3a2634;
-    margin-bottom: 6px;
+    margin: 5px 0;
+    font-size: 17px;
+    color: #333333;
 }
 
 .card p {
-    font-size: 14px;
-    color: #555555;
-    margin-bottom: 10px;
+    font-size: 13px;
+    margin: 5px 0 10px 0;
 }
 
 .badge {
     display: inline-block;
-    background-color: #f4e2e6;
-    color: #8f2d45;
-    font-size: 12px;
+    background-color: #ffd9e8;
+    color: #8b1e4f;
+    border: 1px solid #8b1e4f;
+    font-size: 11px;
     font-weight: bold;
-    padding: 3px 8px;
-    border-radius: 12px;
-    margin-bottom: 8px;
+    padding: 2px 6px;
+    margin-bottom: 6px;
     align-self: flex-start;
 }
 
 .price-tag {
     font-weight: bold;
-    color: #b84a62;
-    font-size: 15px;
-    margin-bottom: 10px;
+    color: #006600;
+    margin-bottom: 8px;
+    font-size: 14px;
 }
 
-/* Two-column layout with Aside */
+/* Two Column Flexbox */
 .two-col {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 15px;
     align-items: flex-start;
 }
 
 .col-main {
-    flex: 2 1 580px;
+    flex: 2 1 540px;
 }
 
 .col-aside {
-    flex: 1 1 260px;
-    background-color: #fff9f9;
-    border: 1px solid #e6d2d6;
-    border-radius: 6px;
-    padding: 18px;
+    flex: 1 1 240px;
+    background-color: #fff0f6;
+    border: 2px dashed #b84a7c;
+    padding: 15px;
 }
 
 .col-aside h3 {
-    font-family: Georgia, serif;
-    font-size: 18px;
-    color: #3a2634;
-    margin-bottom: 10px;
+    margin-top: 0;
+    color: #8b1e4f;
 }
 
-.col-aside ul,
-.styled-list {
-    margin-left: 20px;
-    margin-bottom: 12px;
+.styled-list, .col-aside ul {
+    padding-left: 20px;
+    font-size: 13px;
 }
 
-.col-aside li,
-.styled-list li {
-    margin-bottom: 6px;
-    font-size: 14px;
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #8b1e4f;
+    color: white;
+    padding: 8px 14px;
+    text-decoration: none;
+    border: 1px solid #590f31;
+    font-size: 13px;
+    cursor: pointer;
+    text-align: center;
 }
 
-/* Tables */
+.btn:hover {
+    background-color: #b8326e;
+}
+
+.btn-secondary {
+    background-color: #eeeeee;
+    color: #222222;
+    border: 1px solid #666666;
+}
+
+.btn-secondary:hover {
+    background-color: #dddddd;
+}
+
+/* Simple HTML Tables */
 table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 12px;
-    margin-bottom: 15px;
-    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 12px;
+    font-size: 13px;
 }
 
 th, td {
-    border: 1px solid #d9ccc9;
-    padding: 10px 12px;
+    border: 1px solid #666666;
+    padding: 8px;
     text-align: left;
 }
 
 th {
-    background-color: #3a2634;
-    color: #ffffff;
+    background-color: #8b1e4f;
+    color: white;
 }
 
 tr:nth-child(even) {
-    background-color: #faf4f5;
+    background-color: #f9eef3;
 }
 
 /* Filter Bar */
 .filter-bar {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 8px;
     align-items: center;
-    margin-bottom: 18px;
+    margin-bottom: 15px;
+    background-color: #f3f3f3;
+    padding: 10px;
+    border: 1px solid #cccccc;
 }
 
 .filter-btn {
-    background-color: #f3ecea;
-    color: #3a2634;
-    border: 1px solid #cbbab6;
-    padding: 7px 14px;
-    border-radius: 4px;
+    background-color: #ffffff;
+    color: #222222;
+    border: 1px solid #666666;
+    padding: 6px 12px;
     cursor: pointer;
     font-size: 13px;
-    font-weight: bold;
 }
 
 .filter-btn.active-filter,
 .filter-btn:hover {
-    background-color: #b84a62;
+    background-color: #8b1e4f;
     color: #ffffff;
-    border-color: #b84a62;
 }
 
 .count-note {
-    font-size: 13px;
-    color: #666666;
     margin-left: auto;
+    font-size: 13px;
+    font-weight: bold;
 }
 
 /* Forms */
 .form-group {
-    margin-bottom: 14px;
+    margin-bottom: 12px;
 }
 
 .form-group label {
     display: block;
     font-weight: bold;
-    font-size: 14px;
-    margin-bottom: 5px;
-    color: #3a2634;
+    font-size: 13px;
+    margin-bottom: 4px;
 }
 
 .form-group input[type="text"],
@@ -1183,123 +1139,91 @@ tr:nth-child(even) {
 .form-group select,
 .form-group textarea {
     width: 100%;
-    padding: 9px 10px;
-    border: 1px solid #cbbab6;
-    border-radius: 4px;
-    font-size: 14px;
+    box-sizing: border-box;
+    padding: 7px;
+    border: 1px solid #777777;
+    font-size: 13px;
     font-family: inherit;
-}
-
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-    outline: none;
-    border-color: #b84a62;
 }
 
 .checkbox-row {
     display: flex;
     align-items: center;
-    gap: 8px;
-    font-size: 14px;
+    gap: 6px;
+    font-size: 13px;
 }
 
 .error-msg {
-    color: #c62828;
+    color: red;
     font-size: 12px;
     display: block;
-    margin-top: 4px;
+    margin-top: 3px;
 }
 
 .success-box {
-    background-color: #eaf7ed;
-    border: 1px solid #9bd1a7;
-    color: #1f5c2e;
-    padding: 15px;
-    border-radius: 5px;
-    margin-top: 15px;
+    background-color: #dff0d8;
+    border: 1px solid #3c763d;
+    color: #2b542c;
+    padding: 10px;
+    margin-top: 12px;
+    font-size: 13px;
 }
 
-/* Outfit Result Box */
+/* Outfit Result */
 .outfit-result {
-    background-color: #fdf6f7;
-    border: 2px dashed #c95b72;
-    border-radius: 6px;
-    padding: 18px;
-    margin-top: 18px;
+    background-color: #fff8fb;
+    border: 2px solid #8b1e4f;
+    padding: 14px;
+    margin-top: 15px;
     display: flex;
     flex-wrap: wrap;
-    gap: 18px;
+    gap: 15px;
     align-items: center;
 }
 
 .outfit-result img {
-    width: 220px;
-    height: 220px;
+    width: 190px;
+    height: 190px;
     object-fit: cover;
-    border-radius: 6px;
-    border: 1px solid #ddd;
+    border: 1px solid #666666;
 }
 
 .outfit-details {
-    flex: 1 1 280px;
+    flex: 1 1 250px;
+    font-size: 13px;
 }
 
-/* Gallery Figure Cards */
+/* Gallery Actions */
 .gallery-card {
-    background-color: #ffffff;
-    border: 1px solid #ddd2cf;
-    border-radius: 6px;
-    padding: 12px;
-    flex: 1 1 280px;
-    max-width: 335px;
     text-align: center;
-}
-
-.gallery-card img {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    border-radius: 4px;
-    cursor: pointer;
-    transition: transform 0.2s ease;
-}
-
-.gallery-card img:hover {
-    transform: scale(1.02);
 }
 
 .gallery-card figcaption {
     font-size: 13px;
-    color: #444444;
-    margin: 10px 0;
+    margin: 6px 0 10px 0;
 }
 
 .gallery-actions {
     display: flex;
-    justify-content: space-between;
-    gap: 8px;
-    margin-top: 8px;
+    gap: 6px;
 }
 
 .save-btn {
-    background-color: #f7ecef;
-    color: #b84a62;
-    border: 1px solid #d9a7b2;
-    padding: 6px 10px;
-    border-radius: 4px;
+    flex: 1;
+    background-color: #ffe6f0;
+    color: #8b1e4f;
+    border: 1px solid #8b1e4f;
+    padding: 6px;
     cursor: pointer;
     font-size: 13px;
-    font-weight: bold;
-    flex: 1;
 }
 
 .save-btn.saved {
-    background-color: #b84a62;
-    color: #ffffff;
+    background-color: #8b1e4f;
+    color: white;
 }
 
-/* Lightbox Modal */
+/* Modal */
 .modal-overlay {
     display: none;
     position: fixed;
@@ -1307,128 +1231,106 @@ tr:nth-child(even) {
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 0, 0, 0.75);
+    background-color: rgba(0, 0, 0, 0.7);
     justify-content: center;
     align-items: center;
     z-index: 1000;
-    padding: 20px;
 }
 
 .modal-content {
-    background-color: #ffffff;
-    padding: 18px;
-    border-radius: 6px;
-    max-width: 550px;
-    width: 100%;
+    background-color: white;
+    border: 2px solid #8b1e4f;
+    padding: 15px;
+    max-width: 500px;
+    width: 90%;
     text-align: center;
     position: relative;
 }
 
 .modal-content img {
     max-width: 100%;
-    max-height: 380px;
-    object-fit: contain;
-    border-radius: 4px;
-    margin-bottom: 12px;
+    max-height: 350px;
+    border: 1px solid #999999;
 }
 
 .close-modal {
     position: absolute;
-    top: 10px;
-    right: 14px;
-    font-size: 24px;
-    font-weight: bold;
-    color: #333333;
-    cursor: pointer;
+    top: 6px;
+    right: 10px;
+    font-size: 22px;
     background: none;
     border: none;
+    cursor: pointer;
 }
 
-/* XML Demo Box */
-.xml-code-box {
-    background-color: #f4f4f4;
-    border: 1px solid #cccccc;
-    border-radius: 4px;
-    padding: 14px;
-    overflow-x: auto;
-    font-family: Consolas, "Courier New", monospace;
-    font-size: 12px;
-    color: #222222;
-    margin-top: 12px;
-    white-space: pre;
-}
-
-.xml-status {
-    display: inline-block;
-    background-color: #e6f4ea;
-    color: #1e6b34;
-    border: 1px solid #9fd4ae;
-    padding: 5px 10px;
-    border-radius: 4px;
-    font-size: 13px;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
-
-/* Accordion / Toggle Tips */
+/* Accordion Tips */
 .tip-item {
-    border: 1px solid #e4d8d5;
-    border-radius: 4px;
-    margin-bottom: 10px;
+    border: 1px solid #999999;
+    margin-bottom: 8px;
 }
 
 .tip-header {
     width: 100%;
-    text-align: left;
-    background-color: #f8f2f3;
-    color: #3a2634;
+    background-color: #f2e1e8;
     border: none;
-    padding: 11px 14px;
-    font-size: 14px;
+    padding: 9px 12px;
+    text-align: left;
     font-weight: bold;
+    font-size: 13px;
     cursor: pointer;
     display: flex;
     justify-content: space-between;
 }
 
 .tip-body {
-    padding: 12px 14px;
-    font-size: 14px;
     display: none;
-    background-color: #ffffff;
+    padding: 10px 12px;
+    font-size: 13px;
+    background-color: white;
+}
+
+/* XML Box */
+.xml-status {
+    background-color: #dff0d8;
+    border: 1px solid #3c763d;
+    color: #2b542c;
+    padding: 6px 10px;
+    font-size: 13px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.xml-code-box {
+    background-color: #f4f4f4;
+    border: 1px solid #999999;
+    padding: 10px;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    overflow-x: auto;
+    white-space: pre;
+    margin-top: 10px;
 }
 
 /* Footer */
 footer {
-    background-color: #3a2634;
-    color: #e9dce0;
+    background-color: #8b1e4f;
+    color: white;
     text-align: center;
-    padding: 20px;
-    margin-top: 35px;
+    padding: 15px;
+    margin-top: 25px;
     font-size: 13px;
-    border-top: 4px solid #c95b72;
+    border-top: 4px solid #ff99c2;
 }
 
 footer a {
-    color: #f7cad3;
+    color: #ffd6e7;
     text-decoration: none;
-    margin: 0 8px;
+    margin: 0 6px;
 }
 
 footer a:hover {
     text-decoration: underline;
-}
-
-/* Responsive adjustments */
-@media (max-width: 700px) {
-    .header-container {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .card, .gallery-card {
-        max-width: 100%;
-    }
 }
 </code></pre><h3>7. js/script.js (External JavaScript)</h3><pre><code>/* ==========================================================
    StyleNest - Online Fashion Styling Website
