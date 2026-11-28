@@ -3,151 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Collections | StyleNest Fashion Styling</title>
+    <title>Collections - Online Fashion Styling</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
     <header>
-        <div class="header-container">
-            <div class="logo">
-                <h1>My Fashion Styling Website</h1>
-                <p>Online Fashion Styling - Web Technology Lab Project</p>
-            </div>
-            <nav aria-label="Main Navigation">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="collections.html" class="active">Collections</a></li>
-                    <li><a href="categories.html">Categories</a></li>
-                    <li><a href="outfits.html">Outfit Suggestions</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                </ul>
-            </nav>
-        </div>
+        <h1>StyleNest - Online Fashion Styling</h1>
+        <p>Simple Student Web Technology Project</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="collections.html" class="active">Collections</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="outfits.html">Outfit Suggestions</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
-        <section class="section-box">
-            <h2 class="section-title">Curated Fashion Collections</h2>
-            <p style="margin-bottom: 14px;">
-                Filter our seasonal and occasion-based styling collections using the interactive buttons below.
-            </p>
-
-            <!-- Interactive Filter Bar -->
+        <section class="box">
+            <h2>Fashion Collections</h2>
             <div class="filter-bar">
-                <button class="filter-btn collection-filter-btn active-filter" data-filter="all">All</button>
-                <button class="filter-btn collection-filter-btn" data-filter="Casual">Casual</button>
-                <button class="filter-btn collection-filter-btn" data-filter="Ethnic">Ethnic</button>
-                <button class="filter-btn collection-filter-btn" data-filter="Formal">Formal</button>
-                <button class="filter-btn collection-filter-btn" data-filter="Seasonal">Seasonal</button>
-                <button class="filter-btn collection-filter-btn" data-filter="Party">Party</button>
-                <span id="collectionCount" class="count-note">Showing 6 collection(s)</span>
+                <button class="filter-btn col-filter active-btn" data-cat="all">All</button>
+                <button class="filter-btn col-filter" data-cat="Casual">Casual</button>
+                <button class="filter-btn col-filter" data-cat="Ethnic">Ethnic</button>
+                <button class="filter-btn col-filter" data-cat="Formal">Formal</button>
+                <button class="filter-btn col-filter" data-cat="Seasonal">Seasonal</button>
+                <button class="filter-btn col-filter" data-cat="Party">Party</button>
+                <span id="colCount" class="right-note">Showing 6 items</span>
             </div>
 
-            <div class="flex-grid">
-                <article class="card collection-card" data-category="Casual">
-                    <img src="images/summer-casual.jpg" alt="Pastel Linen Breeze Set">
-                    <span class="badge">Casual</span>
-                    <h3>Pastel Linen Breeze Set</h3>
-                    <p>Airy beige linen shirt with crisp white shorts/trousers and woven tote.</p>
-                    <div class="price-tag">Approx. Rs. 1,899</div>
-                    <a href="outfits.html" class="btn">Style This Look</a>
+            <div class="flex-row">
+                <article class="card col-card" data-cat="Casual">
+                    <img src="images/summer-casual.jpg" alt="Summer Linen Set">
+                    <h3>Summer Linen Set</h3>
+                    <p>Category: Casual | Price: Rs. 1899</p>
+                    <a href="outfits.html" class="btn">Try Outfit</a>
                 </article>
-
-                <article class="card collection-card" data-category="Ethnic">
-                    <img src="images/ethnic-festive.jpg" alt="Peach Festive Embroidered Kurta">
-                    <span class="badge">Ethnic</span>
-                    <h3>Peach Festive Embroidered Kurta</h3>
-                    <p>Chanderi silk-blend kurta paired with zari border dupatta and minimal jewelry.</p>
-                    <div class="price-tag">Approx. Rs. 2,799</div>
-                    <a href="outfits.html" class="btn">Style This Look</a>
+                <article class="card col-card" data-cat="Ethnic">
+                    <img src="images/ethnic-festive.jpg" alt="Peach Festive Kurta">
+                    <h3>Peach Festive Kurta</h3>
+                    <p>Category: Ethnic | Price: Rs. 2799</p>
+                    <a href="outfits.html" class="btn">Try Outfit</a>
                 </article>
-
-                <article class="card collection-card" data-category="Formal">
-                    <img src="images/office-formal.jpg" alt="Classic Navy Tailored Blazer">
-                    <span class="badge">Formal</span>
-                    <h3>Classic Navy Tailored Blazer</h3>
-                    <p>Structured navy jacket over white cotton shirt and beige formal trousers.</p>
-                    <div class="price-tag">Approx. Rs. 3,499</div>
-                    <a href="outfits.html" class="btn">Style This Look</a>
+                <article class="card col-card" data-cat="Formal">
+                    <img src="images/office-formal.jpg" alt="Navy Office Blazer">
+                    <h3>Navy Office Blazer</h3>
+                    <p>Category: Formal | Price: Rs. 3499</p>
+                    <a href="outfits.html" class="btn">Try Outfit</a>
                 </article>
-
-                <article class="card collection-card" data-category="Casual">
-                    <img src="images/streetwear-urban.jpg" alt="Olive Urban Cargo Jacket">
-                    <span class="badge">Casual</span>
-                    <h3>Olive Urban Cargo Jacket</h3>
-                    <p>Relaxed streetwear olive overshirt layered on graphic tee and denim.</p>
-                    <div class="price-tag">Approx. Rs. 2,299</div>
-                    <a href="outfits.html" class="btn">Style This Look</a>
+                <article class="card col-card" data-cat="Casual">
+                    <img src="images/streetwear-urban.jpg" alt="Olive Cargo Jacket">
+                    <h3>Olive Cargo Jacket</h3>
+                    <p>Category: Casual | Price: Rs. 2299</p>
+                    <a href="outfits.html" class="btn">Try Outfit</a>
                 </article>
-
-                <article class="card collection-card" data-category="Seasonal">
-                    <img src="images/winter-cozy.jpg" alt="Camel Wool Trench Coat">
-                    <span class="badge">Seasonal</span>
-                    <h3>Camel Wool Trench Coat</h3>
-                    <p>Warm camel winter coat styled with knit turtleneck and plaid wool scarf.</p>
-                    <div class="price-tag">Approx. Rs. 4,299</div>
-                    <a href="outfits.html" class="btn">Style This Look</a>
+                <article class="card col-card" data-cat="Seasonal">
+                    <img src="images/winter-cozy.jpg" alt="Camel Wool Coat">
+                    <h3>Camel Wool Coat</h3>
+                    <p>Category: Seasonal | Price: Rs. 4299</p>
+                    <a href="outfits.html" class="btn">Try Outfit</a>
                 </article>
-
-                <article class="card collection-card" data-category="Party">
-                    <img src="images/party-evening.jpg" alt="Emerald Satin Evening Outfit">
-                    <span class="badge">Party</span>
-                    <h3>Emerald Satin Evening Outfit</h3>
-                    <p>Flowing emerald green satin evening wear paired with gold clutch and studs.</p>
-                    <div class="price-tag">Approx. Rs. 3,199</div>
-                    <a href="outfits.html" class="btn">Style This Look</a>
+                <article class="card col-card" data-cat="Party">
+                    <img src="images/party-evening.jpg" alt="Emerald Satin Dress">
+                    <h3>Emerald Satin Dress</h3>
+                    <p>Category: Party | Price: Rs. 3199</p>
+                    <a href="outfits.html" class="btn">Try Outfit</a>
                 </article>
             </div>
         </section>
 
-        <!-- XML Structured Data & Well-Formed Demonstration -->
-        <section class="section-box">
-            <h2 class="section-title">Structured XML Fashion Catalog (Live DOMParser Demo)</h2>
-            <p style="margin-bottom: 10px;">
-                Below data is read from our structured XML file (<code>data/fashion_catalog.xml</code>),
-                parsed via JavaScript <code>DOMParser</code>, and verified for well-formed XML rules:
-            </p>
-            <ul class="styled-list">
-                <li>Starts with an XML declaration: <code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;</code></li>
-                <li>Contains a single root element: <code>&lt;fashionCatalog&gt;</code></li>
-                <li>All tags are properly nested, case-sensitive, and closed with matching end tags.</li>
-                <li>All attribute values (like <code>id="ST01"</code> and <code>category="Casual"</code>) are enclosed in quotes.</li>
-            </ul>
-
-            <div id="xmlStatus" class="xml-status">Checking XML structure...</div>
-
+        <section class="box">
+            <h2>XML Fashion Catalog (Well-Formed XML Demo)</h2>
+            <p id="xmlStatus" class="ok-box">Checking XML...</p>
             <table>
                 <thead>
-                    <tr>
-                        <th>ID</th>
-                        <th>Collection Name</th>
-                        <th>Category</th>
-                        <th>Season</th>
-                        <th>Fabric</th>
-                        <th>Price</th>
-                        <th>Styling Tip</th>
-                    </tr>
+                    <tr><th>ID</th><th>Name</th><th>Category</th><th>Season</th><th>Price</th><th>Styling Tip</th></tr>
                 </thead>
-                <tbody id="xmlTableBody">
-                    <tr>
-                        <td colspan="7">Loading XML data...</td>
-                    </tr>
+                <tbody id="xmlBody">
+                    <tr><td colspan="6">Loading XML...</td></tr>
                 </tbody>
             </table>
-
-            <button id="toggleXmlBtn" class="btn btn-secondary">Show Raw XML Code</button>
-            <pre id="xmlSourcePreview" class="xml-code-box" style="display: none;"></pre>
+            <button id="xmlBtn" class="btn btn-light" type="button">Show / Hide XML File</button>
+            <pre id="xmlRaw" class="xml-box hidden"></pre>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 StyleNest - Online Fashion Styling Website | College Web Technology Lab Project</p>
-        <p style="margin-top: 6px;">
-            <a href="index.html">Home</a> |
-            <a href="collections.html">Collections</a> |
-            <a href="categories.html">Categories</a> |
-            <a href="outfits.html">Outfit Suggestions</a> |
+        <p>&copy; 2026 Online Fashion Styling Website</p>
+        <p>
+            <a href="index.html">Home</a>
+            <a href="collections.html">Collections</a>
+            <a href="categories.html">Categories</a>
+            <a href="outfits.html">Outfit Suggestions</a>
             <a href="gallery.html">Gallery</a>
         </p>
     </footer>

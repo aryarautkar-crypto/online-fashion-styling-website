@@ -3,161 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Outfit Suggestions | StyleNest Fashion Styling</title>
+    <title>Outfit Suggestions - Online Fashion Styling</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
     <header>
-        <div class="header-container">
-            <div class="logo">
-                <h1>My Fashion Styling Website</h1>
-                <p>Online Fashion Styling - Web Technology Lab Project</p>
-            </div>
-            <nav aria-label="Main Navigation">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="collections.html">Collections</a></li>
-                    <li><a href="categories.html">Categories</a></li>
-                    <li><a href="outfits.html" class="active">Outfit Suggestions</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                </ul>
-            </nav>
-        </div>
+        <h1>StyleNest - Online Fashion Styling</h1>
+        <p>Simple Student Web Technology Project</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="collections.html">Collections</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="outfits.html" class="active">Outfit Suggestions</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
-        <!-- Interactive Outfit Suggestion Generator -->
-        <section class="section-box">
-            <h2 class="section-title">Instant Outfit Suggestion Generator</h2>
-            <p style="margin-bottom: 16px;">
-                Select your occasion, weather season, and budget below to get a complete outfit recommendation dynamically.
-            </p>
-
-            <div class="flex-grid">
-                <div class="form-group" style="flex: 1 1 200px;">
-                    <label for="genOccasion">Select Occasion:</label>
-                    <select id="genOccasion">
-                        <option value="casual">Casual / College</option>
-                        <option value="formal">Office / Interview</option>
-                        <option value="ethnic">Festival / Family Function</option>
-                        <option value="party">Evening Party / Farewell</option>
-                        <option value="streetwear">Travel / Streetwear</option>
+        <section class="box">
+            <h2>Outfit Suggestion Generator</h2>
+            <div class="flex-row">
+                <div>
+                    <label for="occSelect">Occasion:</label>
+                    <select id="occSelect">
+                        <option value="casual">Casual / Summer</option>
+                        <option value="formal">Office / Formal</option>
+                        <option value="ethnic">Festival / Ethnic</option>
+                        <option value="party">Evening Party</option>
+                        <option value="winter">Winter Outing</option>
                     </select>
                 </div>
-
-                <div class="form-group" style="flex: 1 1 200px;">
-                    <label for="genSeason">Select Season:</label>
-                    <select id="genSeason">
-                        <option value="summer">Summer (Warm)</option>
-                        <option value="winter">Winter (Cold)</option>
-                        <option value="monsoon">Monsoon / Pleasant</option>
-                    </select>
-                </div>
-
-                <div class="form-group" style="flex: 1 1 200px;">
-                    <label for="genBudget">Budget Preference:</label>
-                    <select id="genBudget">
-                        <option value="budget">Budget Friendly (Under Rs. 2,500)</option>
-                        <option value="medium">Mid-Range (Rs. 2,500 - 4,000)</option>
-                        <option value="premium">Premium (Above Rs. 4,000)</option>
+                <div>
+                    <label for="budSelect">Budget:</label>
+                    <select id="budSelect">
+                        <option value="Under Rs. 2,500">Under Rs. 2,500</option>
+                        <option value="Rs. 2,500 - 4,000">Rs. 2,500 - 4,000</option>
+                        <option value="Above Rs. 4,000">Above Rs. 4,000</option>
                     </select>
                 </div>
             </div>
-
-            <button id="generateOutfitBtn" type="button" class="btn">Generate Outfit Suggestion</button>
-
-            <!-- Dynamic DOM Output -->
-            <div id="outfitResult"></div>
+            <p><button id="genBtn" type="button" class="btn">Generate Outfit</button></p>
+            <div id="genResult"></div>
         </section>
 
-        <!-- Form with Full JS Validation + DOM Output -->
         <div class="two-col">
-            <section class="section-box col-main">
-                <h2 class="section-title">Request Personal Styling Advice</h2>
-                <p style="margin-bottom: 14px;">
-                    Need custom outfit help for an upcoming event? Fill out the form below (validated with JavaScript):
-                </p>
+            <section class="box col-main">
+                <h2>Personal Styling Request Form</h2>
+                <form id="reqForm" novalidate>
+                    <label for="uName">Full Name *</label>
+                    <input type="text" id="uName" placeholder="e.g., Riya Sharma">
+                    <span id="eName" class="error"></span>
 
-                <form id="stylingRequestForm" novalidate>
-                    <div class="form-group">
-                        <label for="fullName">Full Name *</label>
-                        <input type="text" id="fullName" placeholder="e.g., Riya Sharma">
-                        <span id="errName" class="error-msg form-error"></span>
-                    </div>
+                    <label for="uEmail">Email *</label>
+                    <input type="email" id="uEmail" placeholder="e.g., riya@example.com">
+                    <span id="eEmail" class="error"></span>
 
-                    <div class="form-group">
-                        <label for="userEmail">Email Address *</label>
-                        <input type="email" id="userEmail" placeholder="e.g., riya@example.com">
-                        <span id="errEmail" class="error-msg form-error"></span>
-                    </div>
+                    <label for="uPhone">Phone (10 digits) *</label>
+                    <input type="tel" id="uPhone" placeholder="e.g., 9876543210">
+                    <span id="ePhone" class="error"></span>
 
-                    <div class="form-group">
-                        <label for="userPhone">Mobile Number (10 digits) *</label>
-                        <input type="tel" id="userPhone" placeholder="e.g., 9876543210">
-                        <span id="errPhone" class="error-msg form-error"></span>
-                    </div>
+                    <label for="uCat">Category *</label>
+                    <select id="uCat">
+                        <option value="">-- Select --</option>
+                        <option value="Casual">Casual</option>
+                        <option value="Formal">Formal</option>
+                        <option value="Ethnic">Ethnic</option>
+                        <option value="Party">Party</option>
+                    </select>
+                    <span id="eCat" class="error"></span>
 
-                    <div class="form-group">
-                        <label for="prefCategory">Preferred Styling Category *</label>
-                        <select id="prefCategory">
-                            <option value="">-- Choose Category --</option>
-                            <option value="Casual Wear">Casual Wear</option>
-                            <option value="Formal & Office">Formal &amp; Office</option>
-                            <option value="Festive Ethnic">Festive Ethnic</option>
-                            <option value="Party & Evening">Party &amp; Evening</option>
-                            <option value="Winter Layering">Winter Layering</option>
-                        </select>
-                        <span id="errCategory" class="error-msg form-error"></span>
-                    </div>
+                    <label for="uDate">Event Date *</label>
+                    <input type="date" id="uDate">
+                    <span id="eDate" class="error"></span>
 
-                    <div class="form-group">
-                        <label for="eventDate">Occasion Date *</label>
-                        <input type="date" id="eventDate">
-                        <span id="errDate" class="error-msg form-error"></span>
-                    </div>
+                    <label for="uNotes">Style Notes *</label>
+                    <textarea id="uNotes" rows="3" placeholder="Write preferred colors or style..."></textarea>
+                    <span id="eNotes" class="error"></span>
 
-                    <div class="form-group">
-                        <label for="styleNotes">Describe Your Style Preferences *</label>
-                        <textarea id="styleNotes" rows="3" placeholder="Mention favorite colors, fit preference, or event theme..."></textarea>
-                        <span id="errNotes" class="error-msg form-error"></span>
-                    </div>
-
-                    <div class="form-group">
-                        <div class="checkbox-row">
-                            <input type="checkbox" id="agreeCheck">
-                            <label for="agreeCheck" style="margin: 0; font-weight: normal;">I agree to receive styling recommendations from StyleNest.</label>
-                        </div>
-                        <span id="errAgree" class="error-msg form-error"></span>
-                    </div>
-
-                    <button type="submit" class="btn">Submit Styling Request</button>
+                    <p><button type="submit" class="btn">Submit Request</button></p>
                 </form>
-
-                <div id="formConfirmation" class="success-box" style="display: none;"></div>
+                <div id="reqOk" class="ok-box hidden"></div>
             </section>
 
-            <aside class="col-aside">
-                <h3>Recent Submitted Requests</h3>
-                <p style="font-size: 13px; margin-bottom: 10px;">
-                    Submitted entries appear below via DOM manipulation:
-                </p>
+            <aside class="col-side">
+                <h3>Submitted Requests</h3>
                 <table>
                     <thead>
-                        <tr>
-                            <th>Name</th>
-                            <th>Category</th>
-                            <th>Date</th>
-                            <th>Notes</th>
-                        </tr>
+                        <tr><th>Name</th><th>Category</th><th>Date</th></tr>
                     </thead>
-                    <tbody id="submittedRequestsBody">
-                        <tr>
-                            <td>Ananya</td>
-                            <td>Festive Ethnic</td>
-                            <td>2026-12-05</td>
-                            <td>Pastel peach kurta styling</td>
-                        </tr>
+                    <tbody id="reqBody">
+                        <tr><td>Ananya</td><td>Ethnic</td><td>2026-12-05</td></tr>
                     </tbody>
                 </table>
             </aside>
@@ -165,12 +103,12 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 StyleNest - Online Fashion Styling Website | College Web Technology Lab Project</p>
-        <p style="margin-top: 6px;">
-            <a href="index.html">Home</a> |
-            <a href="collections.html">Collections</a> |
-            <a href="categories.html">Categories</a> |
-            <a href="outfits.html">Outfit Suggestions</a> |
+        <p>&copy; 2026 Online Fashion Styling Website</p>
+        <p>
+            <a href="index.html">Home</a>
+            <a href="collections.html">Collections</a>
+            <a href="categories.html">Categories</a>
+            <a href="outfits.html">Outfit Suggestions</a>
             <a href="gallery.html">Gallery</a>
         </p>
     </footer>
